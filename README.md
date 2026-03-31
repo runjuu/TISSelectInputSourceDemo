@@ -4,7 +4,7 @@ macOS SwiftUI demo app for assigning custom global shortcuts to keyboard input s
 
 ## Demo
 
-<video src="demo.mp4" controls muted playsinline></video>
+<video src="https://github.com/user-attachments/assets/c8f87985-a0b6-47db-883f-a5a70c732541" controls></video>
 
 ## Problem Being Reproduced
 
